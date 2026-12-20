@@ -22,7 +22,7 @@ app = Client(
 )
 
 
-def compress_video(input_path: str, output_path: str, crf: int = 26) -> None:
+def compress_video(input_path: str, output_path: str, crf: int = 28) -> None:
     """
     بهترین تنظیمات فشرده‌سازی سازگار با تلگرام و منابع سبک:
     - libx264: بهترین تعادل بین کیفیت و حجم با پشتیبانی کامل در تمام نسخه‌های تلگرام
